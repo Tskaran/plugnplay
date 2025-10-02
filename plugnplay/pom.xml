@@ -1,0 +1,21 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+                             http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.plugnplay</groupId>
+    <artifactId>plugnplay</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <modules>
+        <module>plugnplay-core</module>
+        <module>plugnplay-packages</module>
+        <module>plugnplay-annotations</module>
+        <module>plugnplay-developer</module>
+        <module>plugnplay-core</module>
+        <module>plugnplay-packages</module>
+        <module>plugnplay-annotations</module>
+    </modules>
+</project>
